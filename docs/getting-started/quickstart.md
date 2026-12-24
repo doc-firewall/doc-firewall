@@ -9,7 +9,7 @@ Get up and running with DocFirewall in under 5 minutes.
 
 ## Prerequisites
 
--   Python 3.10+
+-   Python 3.11+
 -   (Optional) docker for running benchmarks
 -   (Optional) clamav if T1 Malware scanning is required locally.
 

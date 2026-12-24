@@ -1,6 +1,6 @@
-# Use Python 3.10 slim image for smaller size
-# FROM python:3.10-slim
-FROM --platform=linux/arm64 python:3.10-slim@sha256:4ba18b066cee17f2696cf9a2ba564d7d5eb05a91d6a949326780aa7c6912160d
+# Use Python 3.13 slim image for smaller size (matches requirements-docker.txt)
+# FROM python:3.13-slim
+FROM --platform=linux/arm64 python:3.13-slim@sha256:8ecf205d1da0963036b80808e1d91b2a92c6eb305ecf9e663b5b4934e33d0f1f
 
 # Set working directory
 WORKDIR /app
