@@ -1,6 +1,6 @@
 ---
 title: Installation — Install DocFirewall via pip or Docker
-description: Install DocFirewall with pip install doc-firewall. Requires Python 3.10+. Supports Docker, optional ClamAV for T1 malware scanning, and optional ML extras for advanced detection.
+description: Install DocFirewall with pip install doc-firewall. Requires Python 3.11+. Supports Docker, optional ClamAV for T1 malware scanning, and optional ML extras for advanced detection.
 ---
 
 # Installation
@@ -9,7 +9,7 @@ DocFirewall can be installed via pip or deployed as a Docker container. Multiple
 
 ## Prerequisites
 
-- **Python 3.10+**
+- **Python 3.11+**
 - **ClamAV** (optional — for local antivirus scanning, T1)
 - **Pillow** (optional — for steganography LSB analysis, T7)
 

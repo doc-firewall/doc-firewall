@@ -6,7 +6,7 @@ We welcome contributions to DocFirewall!
 
 ### Prerequisites
 
--   Python 3.10+
+-   Python 3.11+
 -   Poetry (optional, but recommended)
 -   Docker (for AV integration tests)
 

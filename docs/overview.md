@@ -12,7 +12,7 @@ description: Overview of DocFirewall's 12 threat vectors (T1–T12), multi-layer
 **Document Security Scanner for AI & RAG Pipelines**
 
 [![License](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
-[![Python](https://img.shields.io/badge/Python-3.10%2B-blue)](https://www.python.org/)
+[![Python](https://img.shields.io/badge/Python-3.11%2B-blue)](https://www.python.org/)
 [![Docker](https://img.shields.io/badge/Docker-Supported-blue)](https://www.docker.com/)
 
 </div>

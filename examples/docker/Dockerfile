@@ -1,5 +1,5 @@
-# Use Python 3.10 slim image for smaller size
-FROM python:3.10-slim@sha256:26fc00cf5fd6f57ded62e50e27cd3fec9843a3d0f31243c04debb3aba952d9c6
+# Use Python 3.12 slim image for smaller size (doc-firewall 0.3.2 requires <3.13)
+FROM python:3.12-slim@sha256:df5f432ededef71dda688441d1e57f631b2427541ac6cce5cf65da41745d3f76
 
 # Set working directory
 WORKDIR /app
