@@ -5,6 +5,34 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [Unreleased]
+
+### Security
+
+- Cleared 188 of 190 open Dependabot alerts by upgrading `filelock` (>= 4.3.0),
+  `certifi` (>= 2026.10.18, critical: emSign root CAs with compromised
+  intermediate keys), `transformers` (>= 5.25.0) and `pip` (>= 26.2) across the
+  lockfiles. The library's own `filelock` requirement is now `>=4.3.0`. Two
+  `pillow` alerts remain open because no patched release exists yet.
+
+### Changed
+
+- **Breaking: the minimum supported Python is now 3.11** (was 3.10, which
+  reached end of life in October 2026). The patched `filelock` and
+  `transformers` releases no longer support 3.10. Python 3.11–3.14 are
+  supported. The root Docker image moves to `python:3.13-slim` and the example
+  image to `python:3.12-slim`.
+
+### Fixed
+
+- `requirements-docker.txt` and `examples/docker/requirements.txt` could not be
+  installed with `pip install --require-hashes` on Linux: they had been resolved
+  on macOS, so they pinned macOS-only packages (`pyobjc-*`, `ocrmac`) and omitted
+  the Linux-only CUDA packages that `torch` needs. Both are now resolved inside a
+  `linux/arm64` container and verified with a `--require-hashes` install. The
+  `transformers` bump in #266 had also left `examples/docker` inconsistent
+  (5.25.0 with `huggingface-hub` 1.x pins) and uninstallable on Python 3.10.
+
 ## [0.5.1] - 2026-07-11
 
 Theme: **harden the surfaces around detection.** A hardening release that fixes
