@@ -24,7 +24,7 @@ pydantic==2.14.4
     #   pydantic-settings
 pydantic-core==2.50.5
     # via pydantic
-pydantic-settings==2.15.0
+pydantic-settings==2.16.4
     # via doc-firewall (pyproject.toml)
 python-docx==1.2.0
     # via doc-firewall (pyproject.toml)
