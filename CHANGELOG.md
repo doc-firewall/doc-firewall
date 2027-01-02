@@ -7,13 +7,15 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.5.2] - 2027-01-02
+
 ### Security
 
 - Cleared 188 of 190 open Dependabot alerts by upgrading `filelock` (>= 4.3.0),
   `certifi` (>= 2026.10.18, critical: emSign root CAs with compromised
   intermediate keys), `transformers` (>= 5.25.0) and `pip` (>= 26.2) across the
-  lockfiles. The library's own `filelock` requirement is now `>=4.3.0`. Two
-  `pillow` alerts remain open because no patched release exists yet.
+  lockfiles. The library's own `filelock` requirement is now `>=4.3.0`.
+- Upgraded `pillow` to 13.1.0 in the Docker lockfiles (CVE-2026-137940).
 
 ### Changed
 
